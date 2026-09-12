@@ -1,0 +1,74 @@
+[
+  {
+    "id": "custom-white-modern-living-room-mts21yrj",
+    "name": "White Modern Living Room",
+    "category": "decor",
+    "dimensions": {
+      "x": 11.81,
+      "y": 6.73,
+      "z": 5.72
+    },
+    "modelUrl": "/user-uploads/custom-white-modern-living-room-mts21yrj.glb",
+    "thumbnail": "/thumbnails/custom-white-modern-living-room-mts21yrj.png",
+    "description": "Custom uploaded 3D asset (23.0MB, 80,223 triangles).",
+    "triangleCount": 80223,
+    "vertexCount": 81259,
+    "fileSize": 24095252,
+    "uploadedAt": "2026-09-08T02:33:21.778Z",
+    "isUserUploaded": true
+  },
+  {
+    "id": "custom-minimalistic-modern-bedroom-mts1zocp",
+    "name": "Minimalistic Modern Bedroom",
+    "category": "bedroom",
+    "dimensions": {
+      "x": 10.83,
+      "y": 6.19,
+      "z": 7.86
+    },
+    "modelUrl": "/user-uploads/custom-minimalistic-modern-bedroom-mts1zocp.glb",
+    "thumbnail": "/thumbnails/custom-minimalistic-modern-bedroom-mts1zocp.png",
+    "description": "Custom uploaded 3D asset (28.4MB, 83,902 triangles).",
+    "triangleCount": 83902,
+    "vertexCount": 91445,
+    "fileSize": 29770644,
+    "uploadedAt": "2026-09-08T02:31:34.959Z",
+    "isUserUploaded": true
+  },
+  {
+    "id": "custom-neon-bedroom--1--mt4g7od5",
+    "name": "Neon Bedroom",
+    "category": "bedroom",
+    "dimensions": {
+      "x": 6.16,
+      "y": 3.85,
+      "z": 8.01
+    },
+    "modelUrl": "/user-uploads/custom-neon-bedroom--1--mt4g7od5.glb",
+    "thumbnail": "/thumbnails/custom-neon-bedroom--1--mt4g7od5.png",
+    "description": "Custom uploaded 3D asset (25.4MB, 33,609 triangles).",
+    "triangleCount": 33609,
+    "vertexCount": 30081,
+    "fileSize": 26673904,
+    "uploadedAt": "2026-08-22T14:03:14.666Z",
+    "isUserUploaded": true
+  },
+  {
+    "id": "custom-sheenchair-mt4df61e",
+    "name": "SheenChair",
+    "category": "seating",
+    "dimensions": {
+      "x": 0.83,
+      "y": 0.69,
+      "z": 0.57
+    },
+    "modelUrl": "/user-uploads/custom-sheenchair-mt4df61e.glb",
+    "thumbnail": "/thumbnails/custom-sheenchair-mt4df61e.png",
+    "description": "Custom uploaded 3D asset (4.2MB, 39,936 triangles).",
+    "triangleCount": 39936,
+    "vertexCount": 22459,
+    "fileSize": 4396728,
+    "uploadedAt": "2026-08-22T12:45:05.239Z",
+    "isUserUploaded": true
+  }
+]
